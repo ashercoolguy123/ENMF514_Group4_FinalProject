@@ -19,7 +19,7 @@ B = st.number_input("Material budget ($)", min_value = 0.0, value=18000.0, step 
 
 #Create Table
 tab1 = pd.DataFrame({
-    "Product": [A, B, C, D],
+    "Product": ["A", "B", "C", "D"],
     "Margin": [120,60,90,75],
     "Machine_Time": [2.5,1.0,1.8,1.2],
     "Material_Cost": [80,30,50,45],
