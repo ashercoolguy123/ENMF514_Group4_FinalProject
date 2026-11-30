@@ -13,18 +13,18 @@ st.title("Production Optimizer")
 #set up inputs for users (how many products and constraints)
 
 
-n = int(st.number_input("Number of products", min_value=1, max_value=26, value=3, step=1))
-H = st.number_input("Machine hours per week",  min_value=0.0, value=100.0, step =10.00)
-B = st.number_input("Material budget ($)", min_value = 0.0, value=3000.0, step = 100.00)
+n = int(st.number_input("Number of products", min_value=1, max_value=26, value=4, step=1))
+H = st.number_input("Machine hours per week",  min_value=0.0, value=250.0, step =10.00)
+B = st.number_input("Material budget ($)", min_value = 0.0, value=18000.0, step = 200.00)
 
 #Create Table
 tab1 = pd.DataFrame({
-    "Product": [],
-    "Margin": [],
-    "Machine_Time": [],
-    "Material_Cost": [],
-    "Minimum": [],
-    "Maximum": [],
+    "Product": [A, B, C, D],
+    "Margin": [120,60,90,75],
+    "Machine_Time": [2.5,1.0,1.8,1.2],
+    "Material_Cost": [80,30,50,45],
+    "Minimum": [10,20,15,25],
+    "Maximum": [80,150,100,120],
 })
 
 #define the table so that it adjusts when n changes
