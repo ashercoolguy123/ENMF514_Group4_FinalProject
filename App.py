@@ -48,7 +48,7 @@ maximum = prod_info["Maximum"].to_numpy()
 
 
 if st.button("Find Optimal Production"):
-
+    st.subheader("Results:")
     
     result = solve(profit, t, m, minimum, maximum, H, B)    
 
