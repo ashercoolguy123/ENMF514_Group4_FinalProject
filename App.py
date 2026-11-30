@@ -43,12 +43,14 @@ prod_info = st.data_editor(make_table(n), key=rows, hide_index=True)
 
 if st.button("Find Optimal Production"):
 
+    
+    result = solve(profit, t, m, minimum, maximum, H, B)    
+
+
     if prod_info.isnull().values.any() or (minimum > maximum).any():
         st.error("Please fill in every cell, and keep each products Minimum below its Maximum.")
         st.stop()
-
-    result = solve(profit, t, m, minimum, maximum, H, B)    
-
+        
     if not result.success:
         st.error("No solution found, there may be to little budget/hours to produce the minimum products required")
         st.stop()
