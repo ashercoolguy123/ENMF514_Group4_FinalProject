@@ -5,6 +5,13 @@ from scipy.optimize import milp, LinearConstraint, Bounds
 
 
 def solve(profit, t, m, minimum, maximum, H, B):
+
+    profit = prod_info["Margin"].to_numpy()
+    t = prod_info["Machine_Time"].to_numpy()
+    m = prod_info["Material_Cost"].to_numpy()
+    minimum = prod_info["Minimum"].to_numpy()
+    maximum = prod_info["Maximum"].to_numpy()
+    
     n = len(profit)
 
     # SciPy doesnt have a maximum function, so instead we just find the minimum of the negative
