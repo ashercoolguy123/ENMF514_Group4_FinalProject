@@ -40,6 +40,11 @@ rows=f"editor_{n}"
 #show table
 prod_info = st.data_editor(make_table(n), key=rows, hide_index=True)
 
+    profit = prod_info["Margin"].to_numpy()
+    t = prod_info["Machine_Time"].to_numpy()
+    m = prod_info["Material_Cost"].to_numpy()
+    minimum = prod_info["Minimum"].to_numpy()
+    maximum = prod_info["Maximum"].to_numpy()
 
 
 
