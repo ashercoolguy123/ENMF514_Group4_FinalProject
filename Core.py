@@ -2,11 +2,6 @@ import scipy
 import numpy as np
 from scipy.optimize import milp, LinearConstraint, Bounds
 
-    profit = prod_info["Margin"].to_numpy()
-    t = prod_info["Machine_Time"].to_numpy()
-    m = prod_info["Material_Cost"].to_numpy()
-    minimum = prod_info["Minimum"].to_numpy()
-    maximum = prod_info["Maximum"].to_numpy()
 
 def solve(profit, t, m, minimum, maximum, H, B):
 
