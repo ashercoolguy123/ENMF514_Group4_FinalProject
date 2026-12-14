@@ -1,4 +1,4 @@
-# ENMF514_Group4_FinalProject
+
 # Production Optimizer (ENMF 514 – Group 4 Final Project)
 
 A web app that finds the weekly production plan that maximizes total contribution margin, given limited machine hours and a limited material budget. It uses mixed-integer linear programming (MILP) through SciPy's `milp` solver, with a Streamlit interface.
