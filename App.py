@@ -4,7 +4,7 @@ import pandas as pd
 import scipy
 import streamlit as st
 from scipy.optimize import milp, LinearConstraint, Bounds
-from Production_Optimizer_Core import solve
+from Core import solve
 
 #create titles
 
